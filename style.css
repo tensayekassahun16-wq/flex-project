@@ -54,3 +54,28 @@ img{
     height: 220px;
     object-fit: cover;
 }
+.iheader{
+    text-align: center;
+    font-weight: 900;
+    font-size: 36px;
+    color: #1F2937;
+    padding: 32px 0;
+}
+.card-container{
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 160px;
+}
+.box {
+    width: 160px;
+    height: 160px;
+    border: 4px solid #3882F6;
+    border-radius: 16px;
+    margin-bottom: 8px;
+}
