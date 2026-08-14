@@ -38,7 +38,7 @@ body{
 .hleft{
     max-width: 450px;
 }
-button{
+.hbutton{
     background-color: #3882F6;
     font-size: 24px;
     padding-left: 20px;
@@ -94,4 +94,42 @@ img{
     padding: 0 32px 16px;
     text-align: end;
     font-size: 60;
+}
+.bluebox{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+    background-color: #3882F6;
+    color: #E5E7EB;
+    border-radius: 8px;
+    margin: 32px 64px;
+    padding: 32px;
+}
+.boxbox{
+    display: flex;
+    flex-direction: column;
+}
+.bbutton{
+    background-color: #3882F6;
+    color: #E5E7EB;
+    border-radius: 16px;
+    border: 2px solid #E5E7EB;
+    padding: 8px;
+    cursor: pointer;
+}
+.call{
+    font-size: 32px;
+    font-weight: 700;
+}
+#footer{
+    display: flex;
+    background-color: #1F2937;
+    color:#E5E7EB;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+.quote, .bluebox, .hero, .header{
+    padding: 16px 15%;
 }
